@@ -1,0 +1,51 @@
+import React from 'react';
+
+export const CalendarIcon = () => <i className="fas fa-calendar-alt"></i>;
+export const GraduationCapIcon = () => <i className="fas fa-graduation-cap"></i>;
+export const UserShieldIcon = () => <i className="fas fa-user-shield"></i>;
+export const UserGraduateIcon = () => <i className="fas fa-user-graduate"></i>;
+export const ChalkboardTeacherIcon = () => <i className="fas fa-chalkboard-teacher"></i>;
+export const SignInIcon = () => <i className="fas fa-sign-in-alt"></i>;
+export const ArrowRightIcon = () => <i className="fas fa-arrow-right"></i>;
+export const CalendarWeekIcon = () => <i className="fas fa-calendar-week"></i>;
+export const SignOutIcon = () => <i className="fas fa-sign-out-alt"></i>;
+export const PlusCircleIcon = () => <i className="fas fa-plus-circle"></i>;
+export const MagicIcon = () => <i className="fas fa-magic"></i>;
+export const UserTieIcon = () => <i className="fas fa-user-tie"></i>;
+export const EditIcon = () => <i className="fas fa-edit"></i>;
+export const PaperPlaneIcon = () => <i className="fas fa-paper-plane"></i>;
+export const HistoryIcon = () => <i className="fas fa-history"></i>;
+export const TasksIcon = () => <i className="fas fa-tasks"></i>;
+export const CheckIcon = () => <i className="fas fa-check"></i>;
+export const TimesIcon = () => <i className="fas fa-times"></i>;
+export const CheckCircleIcon = () => <i className="fas fa-check-circle"></i>;
+export const ExclamationCircleIcon = () => <i className="fas fa-exclamation-circle"></i>;
+export const ExclamationTriangleIcon = () => <i className="fas fa-exclamation-triangle"></i>;
+export const SyncAltIcon = () => <i className="fas fa-sync-alt"></i>;
+export const SpinnerIcon = () => <i className="fas fa-spinner fa-spin"></i>;
+export const HomeIcon = () => <i className="fas fa-home"></i>;
+export const UsersIcon = () => <i className="fas fa-users-cog"></i>;
+export const UploadIcon = () => <i className="fas fa-upload"></i>;
+export const ScheduleIcon = () => <i className="fas fa-clock"></i>;
+export const BullhornIcon = () => <i className="fas fa-bullhorn"></i>;
+export const ListIcon = () => <i className="fas fa-list-ul"></i>;
+export const DownloadIcon = () => <i className="fas fa-download"></i>;
+export const BookOpenIcon = () => <i className="fas fa-book-open"></i>;
+export const TrashIcon = () => <i className="fas fa-trash-alt"></i>;
+export const InfoCircleIcon = () => <i className="fas fa-info-circle"></i>;
+export const BookIcon = () => <i className="fas fa-book"></i>;
+export const FutbolIcon = () => <i className="fas fa-futbol"></i>;
+export const FlaskIcon = () => <i className="fas fa-flask"></i>;
+
+
+// New Icons for expanded features
+export const ChartBarIcon = () => <i className="fas fa-chart-bar"></i>;
+export const CogIcon = () => <i className="fas fa-cog"></i>;
+export const FileExcelIcon = () => <i className="fas fa-file-excel"></i>;
+export const WifiIcon = () => <i className="fas fa-wifi"></i>;
+export const FileUploadIcon = () => <i className="fas fa-file-upload"></i>;
+export const UserClockIcon = () => <i className="fas fa-user-clock"></i>;
+export const CheckSquareIcon = () => <i className="fas fa-check-square"></i>;
+export const CommentDotsIcon = () => <i className="fas fa-comment-dots"></i>;
+export const DatabaseIcon = () => <i className="fas fa-database"></i>;
+export const ClipboardCheckIcon = () => <i className="fas fa-clipboard-check"></i>;

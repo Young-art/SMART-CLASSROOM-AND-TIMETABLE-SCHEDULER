@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Professional College Timetable Generator",
+  "description": "An advanced AI-powered application for generating, managing, and viewing college timetables. It provides role-based access for administrators, faculty, and students, with features for automatic generation, change requests, and personalized schedules.",
+  "requestFramePermissions": []
+}
